@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Rawya 👩‍💻
 
-<!--
-**rrrawya/rrrawya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Diploma in Web & Mobile Application Development Graduate (2026)  
+💻 Passionate about building modern, user-friendly web applications  
+🚀 Currently learning Full Stack Development  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+- Python, JavaScript, HTML, CSS  
+- Django, Bootstrap  
+- Git & GitHub  
+- MySQL / MariaDB  
+
+---
+
+## 📂 Projects
+
+### University Directory Web Application
+- Built an interactive web application to help users navigate the university campus  
+- Designed a user-friendly interface for locating buildings and accessing information  
+- Technologies: HTML, CSS, JavaScript, PHP, phpMyAdmin  
+
+---
+
+### Full Stack Web Application (Tuwaiq)
+- Developed a web application using Python and Django  
+- Implemented backend functionality and application structure  
+- Used Git & GitHub for version control  
+
+---
+
+## 📫 Contact Me
+- 📧 yyyrawya@gmail.com  
+- 🔗 https://github.com/rrrawya
